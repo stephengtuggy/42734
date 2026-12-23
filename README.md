@@ -1,6 +1,6 @@
 # 42734
 
-Minimal reproduction for [Renovate discussion 42734](https://github.com/renovatebot/renovate/discussions/42734)
+[ARCHIVED] Attempted minimal reproduction for [Renovate discussion 42734](https://github.com/renovatebot/renovate/discussions/42734)
 
 ## Current behavior
 
